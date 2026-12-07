@@ -114,6 +114,8 @@ SCHEMA: List[Setting] = [
             help="The time a booking made there ends by"),
     # Meetings
     Setting("meeting.platforms", "Platforms", "meetings", "list", choices=PLATFORMS, required=True, max_items=len(PLATFORMS)),
+    Setting("meeting.display_name", "Name in meetings", "meetings", "text", max_length=64,
+            help="What the other participants see the room as; blank uses the room's name"),
     Setting("meeting.camera_default_on", "Camera on at join", "meetings", "switch"),
     Setting("meeting.mic_default_on", "Microphone on at join", "meetings", "switch"),
     Setting("meeting.kiosk", "Kiosk", "meetings", "switch", help="The TV's browser fills the screen with no window around it"),

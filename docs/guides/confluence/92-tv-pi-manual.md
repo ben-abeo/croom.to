@@ -251,6 +251,7 @@ If the installer stops with an error, `sudo systemctl start croom` brings the ro
 | Key | Default | Settings page | Notes |
 | --- | --- | --- | --- |
 | room.name | Conference Room | Room | Shown on every screen and the dashboard; the Meet and Zoom name falls back to it. |
+| meeting.display_name | Crystal Conference Room | Meetings | The name the other participants see the room as; blank uses room.name. |
 | room.location | "" | Room | A `REPLACE_…` placeholder counts as none. |
 | room.timezone | UTC (room files America/Chicago) | Room | Also set the OS time zone (Localisation): it drives event times. |
 | room.company | Crystal Practice Management | Room | Door sign; blank shows the logo alone. |
